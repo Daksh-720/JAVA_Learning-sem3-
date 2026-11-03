@@ -33,3 +33,7 @@ The goal is to understand Java concepts through hands-on coding and maintain a s
 - [ ] Multithreading
 - [ ] JDBC / Database Connectivity
 - [ ] Practice Programs
+
+# Java Semester 3 — Sample Questions
+
+A collection of Java sample questions and solutions organized topic-wise for Semester 3 learning and practice.
